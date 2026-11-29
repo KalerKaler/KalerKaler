@@ -53,7 +53,7 @@
 <!--START_LASTFM_ARTISTS:{"period":"overall", "rows": 6}-->
 <a href="https://last.fm" target="_blank"><img src="https://user-images.githubusercontent.com/17434202/215290617-e793598d-d7c9-428f-9975-156db1ba89cc.svg" alt="Last.fm Logo" width="18" height="13"/></a> **Top Artists - All Time**
 
-> `211 ▶️` ∙ **[Eminem](https://www.last.fm/music/Eminem)**<br/>
+> `220 ▶️` ∙ **[Eminem](https://www.last.fm/music/Eminem)**<br/>
 > `131 ▶️` ∙ **[Ellie Minibot](https://www.last.fm/music/Ellie+Minibot)**<br/>
 > `104 ▶️` ∙ **[Neuro-sama](https://www.last.fm/music/Neuro-sama)**<br/>
 > `101 ▶️` ∙ **[Shotgun Willy](https://www.last.fm/music/Shotgun+Willy)**<br/>
@@ -64,16 +64,16 @@
 <!--START_LASTFM_RECENT:{"period":"overall", "rows": 10}-->
 <a href="https://last.fm" target="_blank"><img src="https://user-images.githubusercontent.com/17434202/215290617-e793598d-d7c9-428f-9975-156db1ba89cc.svg" alt="Last.fm Logo" width="18" height="13"/></a> **Recent Tracks**
 
-> 🎶 **[An Offer You Can't Refuse (Remix)](https://www.last.fm/music/S%C4%81n-Z/_/An+Offer+You+Can%27t+Refuse+(Remix))** - Sān-Z<br/>
-> ∙ **[Utopia](https://www.last.fm/music/Neoni/_/Utopia)** - Neoni<br/>
-> ∙ **[Winter Wonderland](https://www.last.fm/music/Neuro+-+Amy+Grant/_/Winter+Wonderland)** - Neuro - Amy Grant<br/>
-> ∙ **[Dial Tone](https://www.last.fm/music/Evil+-+Catch+Your+Breath/_/Dial+Tone)** - Evil - Catch Your Breath<br/>
-> ∙ **[Merry Xmas Everybody](https://www.last.fm/music/Duet+(Neuro/_/Merry+Xmas+Everybody)** - Duet (Neuro<br/>
-> ∙ **[Marsh](https://www.last.fm/music/Eminem/_/Marsh)** - Eminem<br/>
-> ∙ **[Coffee Mate](https://www.last.fm/music/HOYO-MiX/_/Coffee+Mate)** - HOYO-MiX<br/>
-> ∙ **[Somebody Told Me](https://www.last.fm/music/Neuro+-+The+Killers/_/Somebody+Told+Me)** - Neuro - The Killers<br/>
-> ∙ **[Karma Police](https://www.last.fm/music/Evil+-+Radiohead/_/Karma+Police)** - Evil - Radiohead<br/>
-> ∙ **[Karma Police](https://www.last.fm/music/Evil+-+Radiohead/_/Karma+Police)** - Evil - Radiohead<br/>
+> 🎶 **[She Loves Me](https://www.last.fm/music/Eminem/_/She+Loves+Me)** - Eminem<br/>
+> ∙ **[Key (Skit)](https://www.last.fm/music/Eminem/_/Key+(Skit))** - Eminem<br/>
+> ∙ **[These Demons](https://www.last.fm/music/Eminem/_/These+Demons)** - Eminem<br/>
+> ∙ **[Higher](https://www.last.fm/music/Eminem/_/Higher)** - Eminem<br/>
+> ∙ **[Gnat](https://www.last.fm/music/Eminem/_/Gnat)** - Eminem<br/>
+> ∙ **[Guns Blazing](https://www.last.fm/music/Eminem/_/Guns+Blazing)** - Eminem<br/>
+> ∙ **[Favorite Bitch](https://www.last.fm/music/Eminem/_/Favorite+Bitch)** - Eminem<br/>
+> ∙ **[Book of Rhymes](https://www.last.fm/music/Eminem/_/Book+of+Rhymes)** - Eminem<br/>
+> ∙ **[Book of Rhymes](https://www.last.fm/music/Eminem/_/Book+of+Rhymes)** - Eminem<br/>
+> ∙ **[An Offer You Can't Refuse (Remix)](https://www.last.fm/music/S%C4%81n-Z/_/An+Offer+You+Can%27t+Refuse+(Remix))** - Sān-Z<br/>
 <!--END_LASTFM_RECENT-->
 
 ---
