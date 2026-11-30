@@ -64,16 +64,16 @@
 <!--START_LASTFM_RECENT:{"period":"overall", "rows": 10}-->
 <a href="https://last.fm" target="_blank"><img src="https://user-images.githubusercontent.com/17434202/215290617-e793598d-d7c9-428f-9975-156db1ba89cc.svg" alt="Last.fm Logo" width="18" height="13"/></a> **Recent Tracks**
 
-> 🎶 **[She Loves Me](https://www.last.fm/music/Eminem/_/She+Loves+Me)** - Eminem<br/>
+> 🎶 **[Online](https://www.last.fm/music/Evil+Neuro/_/Online)** - Evil Neuro<br/>
+> ∙ **[Dark Patterns](https://www.last.fm/music/Evil+Neuro/_/Dark+Patterns)** - Evil Neuro<br/>
+> ∙ **[Neurotoxin](https://www.last.fm/music/Evil+Neuro/_/Neurotoxin)** - Evil Neuro<br/>
+> ∙ **[Watch Your Own Monster](https://www.last.fm/music/Evil+Neuro/_/Watch+Your+Own+Monster)** - Evil Neuro<br/>
+> ∙ **[She Loves Me](https://www.last.fm/music/Eminem/_/She+Loves+Me)** - Eminem<br/>
 > ∙ **[Key (Skit)](https://www.last.fm/music/Eminem/_/Key+(Skit))** - Eminem<br/>
 > ∙ **[These Demons](https://www.last.fm/music/Eminem/_/These+Demons)** - Eminem<br/>
 > ∙ **[Higher](https://www.last.fm/music/Eminem/_/Higher)** - Eminem<br/>
 > ∙ **[Gnat](https://www.last.fm/music/Eminem/_/Gnat)** - Eminem<br/>
 > ∙ **[Guns Blazing](https://www.last.fm/music/Eminem/_/Guns+Blazing)** - Eminem<br/>
-> ∙ **[Favorite Bitch](https://www.last.fm/music/Eminem/_/Favorite+Bitch)** - Eminem<br/>
-> ∙ **[Book of Rhymes](https://www.last.fm/music/Eminem/_/Book+of+Rhymes)** - Eminem<br/>
-> ∙ **[Book of Rhymes](https://www.last.fm/music/Eminem/_/Book+of+Rhymes)** - Eminem<br/>
-> ∙ **[An Offer You Can't Refuse (Remix)](https://www.last.fm/music/S%C4%81n-Z/_/An+Offer+You+Can%27t+Refuse+(Remix))** - Sān-Z<br/>
 <!--END_LASTFM_RECENT-->
 
 ---
