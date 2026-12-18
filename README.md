@@ -51,29 +51,29 @@
 <h2 align="center">I also <strong>LOVE</strong> music</h2>
 
 <!--START_LISTENBRAINZ_ARTISTS:{"range":"all_time","rows":6}-->
-<a href="https://last.fm" target="_blank"><img src="https://user-images.githubusercontent.com/17434202/215290617-e793598d-d7c9-428f-9975-156db1ba89cc.svg" alt="Last.fm Logo" width="18" height="13"/></a> **Top Artists - All Time**
+🎧 **Top Artists - Past Month**
 
-> `220 ▶️` ∙ **[Eminem](https://www.last.fm/music/Eminem)**<br/>
-> `131 ▶️` ∙ **[Ellie Minibot](https://www.last.fm/music/Ellie+Minibot)**<br/>
-> `104 ▶️` ∙ **[Neuro-sama](https://www.last.fm/music/Neuro-sama)**<br/>
-> `101 ▶️` ∙ **[Shotgun Willy](https://www.last.fm/music/Shotgun+Willy)**<br/>
-> `92 ▶️` ∙ **[Isaa Corva](https://www.last.fm/music/Isaa+Corva)**<br/>
-> `92 ▶️` ∙ **[Moona Hoshinova](https://www.last.fm/music/Moona+Hoshinova)**<br/>
+> `44 ▶️` ∙ **[Neuro-sama](https://www.last.fm/music/Neuro-sama)**<br/>
+> `35 ▶️` ∙ **[Eminem](https://www.last.fm/music/Eminem)**<br/>
+> `25 ▶️` ∙ **[Evil Neuro](https://www.last.fm/music/Evil+Neuro)**<br/>
+> `16 ▶️` ∙ **[HOYO-MiX](https://www.last.fm/music/HOYO-MiX)**<br/>
+> `16 ▶️` ∙ **[Ellie Minibot](https://www.last.fm/music/Ellie+Minibot)**<br/>
+> `15 ▶️` ∙ **[Tom Cardy](https://www.last.fm/music/Tom+Cardy)**<br/>
 <!--END_LISTENBRAINZ_ARTISTS-->
 
 <!--START_LISTENBRAINZ_RECENT:{"rows":10}-->
-<a href="https://last.fm" target="_blank"><img src="https://user-images.githubusercontent.com/17434202/215290617-e793598d-d7c9-428f-9975-156db1ba89cc.svg" alt="Last.fm Logo" width="18" height="13"/></a> **Recent Tracks**
+🎧 **Recent Tracks**
 
-> 🎶 **[Online](https://www.last.fm/music/Evil+Neuro/_/Online)** - Evil Neuro<br/>
-> ∙ **[Dark Patterns](https://www.last.fm/music/Evil+Neuro/_/Dark+Patterns)** - Evil Neuro<br/>
-> ∙ **[Neurotoxin](https://www.last.fm/music/Evil+Neuro/_/Neurotoxin)** - Evil Neuro<br/>
-> ∙ **[Watch Your Own Monster](https://www.last.fm/music/Evil+Neuro/_/Watch+Your+Own+Monster)** - Evil Neuro<br/>
-> ∙ **[She Loves Me](https://www.last.fm/music/Eminem/_/She+Loves+Me)** - Eminem<br/>
-> ∙ **[Key (Skit)](https://www.last.fm/music/Eminem/_/Key+(Skit))** - Eminem<br/>
-> ∙ **[These Demons](https://www.last.fm/music/Eminem/_/These+Demons)** - Eminem<br/>
-> ∙ **[Higher](https://www.last.fm/music/Eminem/_/Higher)** - Eminem<br/>
-> ∙ **[Gnat](https://www.last.fm/music/Eminem/_/Gnat)** - Eminem<br/>
-> ∙ **[Guns Blazing](https://www.last.fm/music/Eminem/_/Guns+Blazing)** - Eminem<br/>
+> 🎶 **[Racing Tides](https://www.last.fm/music/HOYO-MiX/_/Racing+Tides)** - HOYO-MiX<br/>
+> ∙ **[Racing Tides](https://www.last.fm/music/HOYO-MiX/_/Racing+Tides)** - HOYO-MiX<br/>
+> ∙ **[RAD RAD](https://www.last.fm/music/Duet+%28Neuro/_/RAD+RAD)** - Duet (Neuro<br/>
+> ∙ **[Love Game](https://www.last.fm/music/Eminem/_/Love+Game)** - Eminem<br/>
+> ∙ **[Static](https://www.last.fm/music/Neuro+-+FLAVOR+FOLEY/_/Static)** - Neuro - FLAVOR FOLEY<br/>
+> ∙ **[Snow Halation](https://www.last.fm/music/Duet+%28Neuro/_/Snow+Halation)** - Duet (Neuro<br/>
+> ∙ **[MACHINE](https://www.last.fm/music/Neoni/_/MACHINE)** - Neoni<br/>
+> ∙ **[TIAN TIAN](https://www.last.fm/music/Neuro+-+mili/_/TIAN+TIAN)** - Neuro - mili<br/>
+> ∙ **[Do It All The Time](https://www.last.fm/music/Neuro+-+IDKHOW/_/Do+It+All+The+Time)** - Neuro - IDKHOW<br/>
+> ∙ **[Marcel Maze](https://www.last.fm/music/HOYO-MiX/_/Marcel+Maze)** - HOYO-MiX<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ---
