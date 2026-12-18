@@ -1,27 +1,33 @@
-name: 🎵 Update Last.fm Stats
+name: 🎵 Update ListenBrainz Stats
 
 on:
   schedule:
     - cron: '0 */6 * * *'
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
-  update-lastfm:
+  update-listenbrainz:
     name: 🎤 Update Music Stats
     runs-on: ubuntu-latest
-
     steps:
-      - name: 🎵 Update Last.fm README
-        uses: dxnter/lastfm-readme@v1
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
         with:
-          LASTFM_API_KEY: ${{ secrets.LASTFM_API_KEY }}
-          LASTFM_USER: cwxesx
+          node-version: 20
 
-          COMMIT_MESSAGE: 'Update music stats from Github Action'
-
-          # Optional: For cross-repository updates
-          # GH_TOKEN: ${{ secrets.GH_TOKEN }}
-          # REPOSITORY: username/repository
-
-          # Optional: Target a different file
+      - name: 🎵 Update ListenBrainz README
+        run: node .github/scripts/update-listenbrainz.mjs
+        env:
+          LB_USER: cwxesx
           # TARGET_FILE: profile/README.md
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || (git commit -m "Update music stats from Github Action" && git push)
