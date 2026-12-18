@@ -50,7 +50,7 @@
 
 <h2 align="center">I also <strong>LOVE</strong> music</h2>
 
-<!--START_LASTFM_ARTISTS:{"period":"overall", "rows": 6}-->
+<!--START_LISTENBRAINZ_ARTISTS:{"range":"all_time","rows":6}-->
 <a href="https://last.fm" target="_blank"><img src="https://user-images.githubusercontent.com/17434202/215290617-e793598d-d7c9-428f-9975-156db1ba89cc.svg" alt="Last.fm Logo" width="18" height="13"/></a> **Top Artists - All Time**
 
 > `220 ▶️` ∙ **[Eminem](https://www.last.fm/music/Eminem)**<br/>
@@ -59,9 +59,9 @@
 > `101 ▶️` ∙ **[Shotgun Willy](https://www.last.fm/music/Shotgun+Willy)**<br/>
 > `92 ▶️` ∙ **[Isaa Corva](https://www.last.fm/music/Isaa+Corva)**<br/>
 > `92 ▶️` ∙ **[Moona Hoshinova](https://www.last.fm/music/Moona+Hoshinova)**<br/>
-<!--END_LASTFM_ARTISTS-->
+<!--END_LISTENBRAINZ_ARTISTS-->
 
-<!--START_LASTFM_RECENT:{"period":"overall", "rows": 10}-->
+<!--START_LISTENBRAINZ_RECENT:{"rows":10}-->
 <a href="https://last.fm" target="_blank"><img src="https://user-images.githubusercontent.com/17434202/215290617-e793598d-d7c9-428f-9975-156db1ba89cc.svg" alt="Last.fm Logo" width="18" height="13"/></a> **Recent Tracks**
 
 > 🎶 **[Online](https://www.last.fm/music/Evil+Neuro/_/Online)** - Evil Neuro<br/>
@@ -74,7 +74,7 @@
 > ∙ **[Higher](https://www.last.fm/music/Eminem/_/Higher)** - Eminem<br/>
 > ∙ **[Gnat](https://www.last.fm/music/Eminem/_/Gnat)** - Eminem<br/>
 > ∙ **[Guns Blazing](https://www.last.fm/music/Eminem/_/Guns+Blazing)** - Eminem<br/>
-<!--END_LASTFM_RECENT-->
+<!--END_LISTENBRAINZ_RECENT-->
 
 ---
 
