@@ -64,16 +64,16 @@
 <!--START_LISTENBRAINZ_RECENT:{"rows":10}-->
 🎧 **Recent Tracks**
 
-> 🎶 **[Racing Tides](https://www.last.fm/music/HOYO-MiX/_/Racing+Tides)** - HOYO-MiX<br/>
-> ∙ **[Racing Tides](https://www.last.fm/music/HOYO-MiX/_/Racing+Tides)** - HOYO-MiX<br/>
-> ∙ **[RAD RAD](https://www.last.fm/music/Duet+%28Neuro/_/RAD+RAD)** - Duet (Neuro<br/>
-> ∙ **[Love Game](https://www.last.fm/music/Eminem/_/Love+Game)** - Eminem<br/>
-> ∙ **[Static](https://www.last.fm/music/Neuro+-+FLAVOR+FOLEY/_/Static)** - Neuro - FLAVOR FOLEY<br/>
-> ∙ **[Snow Halation](https://www.last.fm/music/Duet+%28Neuro/_/Snow+Halation)** - Duet (Neuro<br/>
-> ∙ **[MACHINE](https://www.last.fm/music/Neoni/_/MACHINE)** - Neoni<br/>
-> ∙ **[TIAN TIAN](https://www.last.fm/music/Neuro+-+mili/_/TIAN+TIAN)** - Neuro - mili<br/>
-> ∙ **[Do It All The Time](https://www.last.fm/music/Neuro+-+IDKHOW/_/Do+It+All+The+Time)** - Neuro - IDKHOW<br/>
-> ∙ **[Marcel Maze](https://www.last.fm/music/HOYO-MiX/_/Marcel+Maze)** - HOYO-MiX<br/>
+> ∙ **[The Revolution Will Be Televised](https://www.last.fm/music/Ren/_/The+Revolution+Will+Be+Televised)** - Ren<br/>
+> ∙ **[Falling Down Again](https://www.last.fm/music/Ren/_/Falling+Down+Again)** - Ren<br/>
+> ∙ **[HALFWAYHOUSE](https://www.last.fm/music/Ren%2C+Lily+Fangz+%26+Chris+Webby/_/HALFWAYHOUSE)** - Ren, Lily Fangz & Chris Webby<br/>
+> ∙ **[Proof of Life](https://www.last.fm/music/Jordy+%26+Elt+Cheekz/_/Proof+of+Life)** - Jordy & Elt Cheekz<br/>
+> ∙ **[I'm not afraid of anything](https://www.last.fm/music/Ren/_/I'm+not+afraid+of+anything)** - Ren<br/>
+> ∙ **[HORSE GIRLS! (Umamusume) (feat. anoravt)](https://www.last.fm/music/Rustage/_/HORSE+GIRLS!+%28Umamusume%29+%28feat.+anoravt%29)** - Rustage<br/>
+> ∙ **[Gameboy](https://www.last.fm/music/Ayiko+%26+Silvervale/_/Gameboy)** - Ayiko & Silvervale<br/>
+> ∙ **[Closer](https://www.last.fm/music/Neuro-sama/_/Closer)** - Neuro-sama<br/>
+> ∙ **[through the blue](https://www.last.fm/music/Mori+Calliope/_/through+the+blue)** - Mori Calliope<br/>
+> ∙ **[Scatterbrain](https://www.last.fm/music/nihmune/_/Scatterbrain)** - nihmune<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ---
