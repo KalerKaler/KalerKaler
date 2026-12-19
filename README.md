@@ -64,6 +64,7 @@
 <!--START_LISTENBRAINZ_RECENT:{"rows":10}-->
 🎧 **Recent Tracks**
 
+> ∙ **[Neuro & Evil - The Live Concert](https://www.last.fm/music/vedal987/_/Neuro+%26+Evil+-+The+Live+Concert)** - vedal987<br/>
 > ∙ **[Yah Yah](https://www.last.fm/music/Eminem/_/Yah+Yah)** - Eminem<br/>
 > ∙ **[Yah Yah](https://www.last.fm/music/Eminem/_/Yah+Yah)** - Eminem<br/>
 > ∙ **[ドラマツルギー (Dramaturgy)](https://www.last.fm/music/Evil+-+Eve/_/%E3%83%89%E3%83%A9%E3%83%9E%E3%83%84%E3%83%AB%E3%82%AE%E3%83%BC+%28Dramaturgy%29)** - Evil - Eve<br/>
@@ -72,7 +73,6 @@
 > ∙ **[Em Calls Paul (skit)](https://www.last.fm/music/Eminem/_/Em+Calls+Paul+%28skit%29)** - Eminem<br/>
 > ∙ **[Zeus](https://www.last.fm/music/Eminem/_/Zeus)** - Eminem<br/>
 > ∙ **[Zeus](https://www.last.fm/music/Eminem/_/Zeus)** - Eminem<br/>
-> ∙ **[And I'm Home](https://www.last.fm/music/Duet+%28Neuro/_/And+I'm+Home)** - Duet (Neuro<br/>
 > ∙ **[And I'm Home](https://www.last.fm/music/Duet+%28Neuro/_/And+I'm+Home)** - Duet (Neuro<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
