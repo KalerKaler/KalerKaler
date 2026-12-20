@@ -51,29 +51,14 @@
 <h2 align="center">I also <strong>LOVE</strong> music</h2>
 
 <!--START_LISTENBRAINZ_ARTISTS:{"range":"all_time","rows":6}-->
-🎧 **Top Artists - Past Month**
+🎧 **Top Artists**
 
-> `44 ▶️` ∙ **[Neuro-sama](https://www.last.fm/music/Neuro-sama)**<br/>
-> `35 ▶️` ∙ **[Eminem](https://www.last.fm/music/Eminem)**<br/>
-> `25 ▶️` ∙ **[Evil Neuro](https://www.last.fm/music/Evil+Neuro)**<br/>
-> `16 ▶️` ∙ **[HOYO-MiX](https://www.last.fm/music/HOYO-MiX)**<br/>
-> `16 ▶️` ∙ **[Ellie Minibot](https://www.last.fm/music/Ellie+Minibot)**<br/>
-> `15 ▶️` ∙ **[Tom Cardy](https://www.last.fm/music/Tom+Cardy)**<br/>
+> No stats available yet.
 <!--END_LISTENBRAINZ_ARTISTS-->
 
 <!--START_LISTENBRAINZ_RECENT:{"rows":10}-->
 🎧 **Recent Tracks**
 
-> ∙ **[Neuro & Evil - The Live Concert](https://www.last.fm/music/vedal987/_/Neuro+%26+Evil+-+The+Live+Concert)** - vedal987<br/>
-> ∙ **[Yah Yah](https://www.last.fm/music/Eminem/_/Yah+Yah)** - Eminem<br/>
-> ∙ **[Yah Yah](https://www.last.fm/music/Eminem/_/Yah+Yah)** - Eminem<br/>
-> ∙ **[ドラマツルギー (Dramaturgy)](https://www.last.fm/music/Evil+-+Eve/_/%E3%83%89%E3%83%A9%E3%83%9E%E3%83%84%E3%83%AB%E3%82%AE%E3%83%BC+%28Dramaturgy%29)** - Evil - Eve<br/>
-> ∙ **[ドラマツルギー (Dramaturgy)](https://www.last.fm/music/Evil+-+Eve/_/%E3%83%89%E3%83%A9%E3%83%9E%E3%83%84%E3%83%AB%E3%82%AE%E3%83%BC+%28Dramaturgy%29)** - Evil - Eve<br/>
-> ∙ **[Em Calls Paul (Skit)](https://www.last.fm/music/Eminem/_/Em+Calls+Paul+%28Skit%29)** - Eminem<br/>
-> ∙ **[Em Calls Paul (skit)](https://www.last.fm/music/Eminem/_/Em+Calls+Paul+%28skit%29)** - Eminem<br/>
-> ∙ **[Zeus](https://www.last.fm/music/Eminem/_/Zeus)** - Eminem<br/>
-> ∙ **[Zeus](https://www.last.fm/music/Eminem/_/Zeus)** - Eminem<br/>
-> ∙ **[And I'm Home](https://www.last.fm/music/Duet+%28Neuro/_/And+I'm+Home)** - Duet (Neuro<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ---
