@@ -51,14 +51,29 @@
 <h2 align="center">I also <strong>LOVE</strong> music</h2>
 
 <!--START_LISTENBRAINZ_ARTISTS:{"range":"all_time","rows":6}-->
-🎧 **Top Artists**
+🎧 **Top Artists - Past Month**
 
-> No stats available yet.
+> `44 ▶️` ∙ **[Neuro-sama](https://www.last.fm/music/Neuro-sama)**<br/>
+> `35 ▶️` ∙ **[Eminem](https://www.last.fm/music/Eminem)**<br/>
+> `25 ▶️` ∙ **[Evil Neuro](https://www.last.fm/music/Evil+Neuro)**<br/>
+> `16 ▶️` ∙ **[HOYO-MiX](https://www.last.fm/music/HOYO-MiX)**<br/>
+> `16 ▶️` ∙ **[Ellie Minibot](https://www.last.fm/music/Ellie+Minibot)**<br/>
+> `15 ▶️` ∙ **[Tom Cardy](https://www.last.fm/music/Tom+Cardy)**<br/>
 <!--END_LISTENBRAINZ_ARTISTS-->
 
 <!--START_LISTENBRAINZ_RECENT:{"rows":10}-->
 🎧 **Recent Tracks**
 
+> ∙ **[Neurotoxin](https://www.last.fm/music/Evil+Neuro/_/Neurotoxin)** - Evil Neuro<br/>
+> ∙ **[Watch Your Own Monster](https://www.last.fm/music/Evil+Neuro/_/Watch+Your+Own+Monster)** - Evil Neuro<br/>
+> ∙ **[Dark Patterns](https://www.last.fm/music/Evil+Neuro/_/Dark+Patterns)** - Evil Neuro<br/>
+> ∙ **[Neurotoxin](https://www.last.fm/music/Evil+Neuro/_/Neurotoxin)** - Evil Neuro<br/>
+> ∙ **[Watch Your Own Monster](https://www.last.fm/music/Evil+Neuro/_/Watch+Your+Own+Monster)** - Evil Neuro<br/>
+> ∙ **[Dark Patterns](https://www.last.fm/music/Evil+Neuro/_/Dark+Patterns)** - Evil Neuro<br/>
+> ∙ **[Neurotoxin](https://www.last.fm/music/Evil+Neuro/_/Neurotoxin)** - Evil Neuro<br/>
+> ∙ **[Watch Your Own Monster](https://www.last.fm/music/Evil+Neuro/_/Watch+Your+Own+Monster)** - Evil Neuro<br/>
+> ∙ **[Neuro & Evil - The Live Concert](https://www.last.fm/music/Vedal987/_/Neuro+%26+Evil+-+The+Live+Concert)** - Vedal987<br/>
+> ∙ **[Neuro & Evil - The Live Concert](https://www.last.fm/music/vedal987/_/Neuro+%26+Evil+-+The+Live+Concert)** - vedal987<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ---
