@@ -64,16 +64,16 @@
 <!--START_LISTENBRAINZ_RECENT:{"rows":10}-->
 🎧 **Recent Tracks**
 
+> ∙ **[Mesmerizer (feat. Neuro-sama)](https://www.last.fm/music/Bao+The+Whale/_/Mesmerizer+%28feat.+Neuro-sama%29)** - Bao The Whale<br/>
+> ∙ **[Irrationality](https://www.last.fm/music/Neuro-sama/_/Irrationality)** - Neuro-sama<br/>
+> ∙ **[Closer](https://www.last.fm/music/Neuro-sama/_/Closer)** - Neuro-sama<br/>
+> ∙ **[What Comes Next](https://www.last.fm/music/Neuro-sama/_/What+Comes+Next)** - Neuro-sama<br/>
+> ∙ **[Worldwide Personality](https://www.last.fm/music/Neuro-sama/_/Worldwide+Personality)** - Neuro-sama<br/>
+> ∙ **[Pattern Recognition](https://www.last.fm/music/Neuro-sama/_/Pattern+Recognition)** - Neuro-sama<br/>
 > ∙ **[Neurotoxin](https://www.last.fm/music/Evil+Neuro/_/Neurotoxin)** - Evil Neuro<br/>
 > ∙ **[Watch Your Own Monster](https://www.last.fm/music/Evil+Neuro/_/Watch+Your+Own+Monster)** - Evil Neuro<br/>
 > ∙ **[Dark Patterns](https://www.last.fm/music/Evil+Neuro/_/Dark+Patterns)** - Evil Neuro<br/>
 > ∙ **[Neurotoxin](https://www.last.fm/music/Evil+Neuro/_/Neurotoxin)** - Evil Neuro<br/>
-> ∙ **[Watch Your Own Monster](https://www.last.fm/music/Evil+Neuro/_/Watch+Your+Own+Monster)** - Evil Neuro<br/>
-> ∙ **[Dark Patterns](https://www.last.fm/music/Evil+Neuro/_/Dark+Patterns)** - Evil Neuro<br/>
-> ∙ **[Neurotoxin](https://www.last.fm/music/Evil+Neuro/_/Neurotoxin)** - Evil Neuro<br/>
-> ∙ **[Watch Your Own Monster](https://www.last.fm/music/Evil+Neuro/_/Watch+Your+Own+Monster)** - Evil Neuro<br/>
-> ∙ **[Neuro & Evil - The Live Concert](https://www.last.fm/music/Vedal987/_/Neuro+%26+Evil+-+The+Live+Concert)** - Vedal987<br/>
-> ∙ **[Neuro & Evil - The Live Concert](https://www.last.fm/music/vedal987/_/Neuro+%26+Evil+-+The+Live+Concert)** - vedal987<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ---
