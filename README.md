@@ -64,16 +64,16 @@
 <!--START_LISTENBRAINZ_RECENT:{"rows":10}-->
 🎧 **Recent Tracks**
 
-> ∙ **[Mesmerizer (feat. Neuro-sama)](https://www.last.fm/music/Bao+The+Whale/_/Mesmerizer+%28feat.+Neuro-sama%29)** - Bao The Whale<br/>
-> ∙ **[Irrationality](https://www.last.fm/music/Neuro-sama/_/Irrationality)** - Neuro-sama<br/>
-> ∙ **[Closer](https://www.last.fm/music/Neuro-sama/_/Closer)** - Neuro-sama<br/>
-> ∙ **[What Comes Next](https://www.last.fm/music/Neuro-sama/_/What+Comes+Next)** - Neuro-sama<br/>
-> ∙ **[Worldwide Personality](https://www.last.fm/music/Neuro-sama/_/Worldwide+Personality)** - Neuro-sama<br/>
-> ∙ **[Pattern Recognition](https://www.last.fm/music/Neuro-sama/_/Pattern+Recognition)** - Neuro-sama<br/>
-> ∙ **[Neurotoxin](https://www.last.fm/music/Evil+Neuro/_/Neurotoxin)** - Evil Neuro<br/>
-> ∙ **[Watch Your Own Monster](https://www.last.fm/music/Evil+Neuro/_/Watch+Your+Own+Monster)** - Evil Neuro<br/>
 > ∙ **[Dark Patterns](https://www.last.fm/music/Evil+Neuro/_/Dark+Patterns)** - Evil Neuro<br/>
-> ∙ **[Neurotoxin](https://www.last.fm/music/Evil+Neuro/_/Neurotoxin)** - Evil Neuro<br/>
+> ∙ **[Come Down (feat. Evil Neuro)](https://www.last.fm/music/nihmune/_/Come+Down+%28feat.+Evil+Neuro%29)** - nihmune<br/>
+> ∙ **[Doki Doki Forever (feat. Rachie, Chi-Chi & Kathy-Chan)](https://www.last.fm/music/Or3o/_/Doki+Doki+Forever+%28feat.+Rachie%2C+Chi-Chi+%26+Kathy-Chan%29)** - Or3o<br/>
+> ∙ **[ALL GIRLS ARE THE SAME](https://www.last.fm/music/R%C3%98NIN/_/ALL+GIRLS+ARE+THE+SAME)** - RØNIN<br/>
+> ∙ **[Where Is The Love?](https://www.last.fm/music/Black+Eyed+Peas/_/Where+Is+The+Love%3F)** - Black Eyed Peas<br/>
+> ∙ **[Free Bird](https://www.last.fm/music/Lynyrd+Skynyrd/_/Free+Bird)** - Lynyrd Skynyrd<br/>
+> ∙ **[Just Can't Get Enough](https://www.last.fm/music/Black+Eyed+Peas/_/Just+Can't+Get+Enough)** - Black Eyed Peas<br/>
+> ∙ **[Give Me Everything (feat. Ne-Yo, Afrojack & Nayer)](https://www.last.fm/music/Pitbull/_/Give+Me+Everything+%28feat.+Ne-Yo%2C+Afrojack+%26+Nayer%29)** - Pitbull<br/>
+> ∙ **[Boom Boom Pow](https://www.last.fm/music/Black+Eyed+Peas/_/Boom+Boom+Pow)** - Black Eyed Peas<br/>
+> ∙ **[RITMO (Bad Boys For Life)](https://www.last.fm/music/Black+Eyed+Peas/_/RITMO+%28Bad+Boys+For+Life%29)** - Black Eyed Peas<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ---
