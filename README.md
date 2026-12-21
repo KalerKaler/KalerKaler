@@ -64,16 +64,16 @@
 <!--START_LISTENBRAINZ_RECENT:{"rows":10}-->
 🎧 **Recent Tracks**
 
-> ∙ **[Dark Patterns](https://www.last.fm/music/Evil+Neuro/_/Dark+Patterns)** - Evil Neuro<br/>
-> ∙ **[Come Down (feat. Evil Neuro)](https://www.last.fm/music/nihmune/_/Come+Down+%28feat.+Evil+Neuro%29)** - nihmune<br/>
-> ∙ **[Doki Doki Forever (feat. Rachie, Chi-Chi & Kathy-Chan)](https://www.last.fm/music/Or3o/_/Doki+Doki+Forever+%28feat.+Rachie%2C+Chi-Chi+%26+Kathy-Chan%29)** - Or3o<br/>
-> ∙ **[ALL GIRLS ARE THE SAME](https://www.last.fm/music/R%C3%98NIN/_/ALL+GIRLS+ARE+THE+SAME)** - RØNIN<br/>
-> ∙ **[Where Is The Love?](https://www.last.fm/music/Black+Eyed+Peas/_/Where+Is+The+Love%3F)** - Black Eyed Peas<br/>
-> ∙ **[Free Bird](https://www.last.fm/music/Lynyrd+Skynyrd/_/Free+Bird)** - Lynyrd Skynyrd<br/>
-> ∙ **[Just Can't Get Enough](https://www.last.fm/music/Black+Eyed+Peas/_/Just+Can't+Get+Enough)** - Black Eyed Peas<br/>
-> ∙ **[Give Me Everything (feat. Ne-Yo, Afrojack & Nayer)](https://www.last.fm/music/Pitbull/_/Give+Me+Everything+%28feat.+Ne-Yo%2C+Afrojack+%26+Nayer%29)** - Pitbull<br/>
-> ∙ **[Boom Boom Pow](https://www.last.fm/music/Black+Eyed+Peas/_/Boom+Boom+Pow)** - Black Eyed Peas<br/>
-> ∙ **[RITMO (Bad Boys For Life)](https://www.last.fm/music/Black+Eyed+Peas/_/RITMO+%28Bad+Boys+For+Life%29)** - Black Eyed Peas<br/>
+> ∙ **[Founding Fathers (Rap)](https://www.last.fm/music/Trevor+Moore/_/Founding+Fathers+%28Rap%29)** - Trevor Moore<br/>
+> ∙ **[My Computer Just Became Self Aware](https://www.last.fm/music/Trevor+Moore/_/My+Computer+Just+Became+Self+Aware)** - Trevor Moore<br/>
+> ∙ **[Music Box](https://www.last.fm/music/Eminem/_/Music+Box)** - Eminem<br/>
+> ∙ **[Lovin'♡Rabbit](https://www.last.fm/music/Raon/_/Lovin'%E2%99%A1Rabbit)** - Raon<br/>
+> ∙ **[Planet 9](https://www.last.fm/music/nihmune/_/Planet+9)** - nihmune<br/>
+> ∙ **[Redwoods](https://www.last.fm/music/nihmune/_/Redwoods)** - nihmune<br/>
+> ∙ **[What we Know](https://www.last.fm/music/nihmune/_/What+we+Know)** - nihmune<br/>
+> ∙ **[Hardly Working](https://www.last.fm/music/nihmune/_/Hardly+Working)** - nihmune<br/>
+> ∙ **[Purpose](https://www.last.fm/music/nihmune/_/Purpose)** - nihmune<br/>
+> ∙ **[Rewind (feat. Andrew Holmes)](https://www.last.fm/music/nihmune/_/Rewind+%28feat.+Andrew+Holmes%29)** - nihmune<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ---
