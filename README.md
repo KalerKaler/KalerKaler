@@ -64,6 +64,9 @@
 <!--START_LISTENBRAINZ_RECENT:{"rows":10}-->
 🎧 **Recent Tracks**
 
+> ∙ **[Irrationality](https://www.last.fm/music/Neuro-sama/_/Irrationality)** - Neuro-sama<br/>
+> ∙ **[Irrationality](https://www.last.fm/music/Neuro-sama/_/Irrationality)** - Neuro-sama<br/>
+> ∙ **[My Computer Just Became Self Aware](https://www.last.fm/music/Trevor+Moore/_/My+Computer+Just+Became+Self+Aware)** - Trevor Moore<br/>
 > ∙ **[Founding Fathers (Rap)](https://www.last.fm/music/Trevor+Moore/_/Founding+Fathers+%28Rap%29)** - Trevor Moore<br/>
 > ∙ **[My Computer Just Became Self Aware](https://www.last.fm/music/Trevor+Moore/_/My+Computer+Just+Became+Self+Aware)** - Trevor Moore<br/>
 > ∙ **[Music Box](https://www.last.fm/music/Eminem/_/Music+Box)** - Eminem<br/>
@@ -71,9 +74,6 @@
 > ∙ **[Planet 9](https://www.last.fm/music/nihmune/_/Planet+9)** - nihmune<br/>
 > ∙ **[Redwoods](https://www.last.fm/music/nihmune/_/Redwoods)** - nihmune<br/>
 > ∙ **[What we Know](https://www.last.fm/music/nihmune/_/What+we+Know)** - nihmune<br/>
-> ∙ **[Hardly Working](https://www.last.fm/music/nihmune/_/Hardly+Working)** - nihmune<br/>
-> ∙ **[Purpose](https://www.last.fm/music/nihmune/_/Purpose)** - nihmune<br/>
-> ∙ **[Rewind (feat. Andrew Holmes)](https://www.last.fm/music/nihmune/_/Rewind+%28feat.+Andrew+Holmes%29)** - nihmune<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ---
