@@ -64,16 +64,16 @@
 <!--START_LISTENBRAINZ_RECENT:{"rows":10}-->
 🎧 **Recent Tracks**
 
-> ∙ **[I'm Not Good at This Adult Shit](https://www.last.fm/music/Trevor+Moore/_/I'm+Not+Good+at+This+Adult+Shit)** - Trevor Moore<br/>
-> ∙ **[Help Me](https://www.last.fm/music/Trevor+Moore/_/Help+Me)** - Trevor Moore<br/>
-> ∙ **[The Pope Rap (Modern Day Profit)](https://www.last.fm/music/Trevor+Moore/_/The+Pope+Rap+%28Modern+Day+Profit%29)** - Trevor Moore<br/>
-> ∙ **[High in Church](https://www.last.fm/music/Trevor+Moore/_/High+in+Church)** - Trevor Moore<br/>
-> ∙ **[Gays Got Married](https://www.last.fm/music/Trevor+Moore/_/Gays+Got+Married)** - Trevor Moore<br/>
-> ∙ **[What About Mouthwash?](https://www.last.fm/music/Trevor+Moore/_/What+About+Mouthwash%3F)** - Trevor Moore<br/>
-> ∙ **[What About Mouthwash?](https://www.last.fm/music/Trevor+Moore/_/What+About+Mouthwash%3F)** - Trevor Moore<br/>
+> ∙ **[Online](https://www.last.fm/music/Evil+Neuro/_/Online)** - Evil Neuro<br/>
+> ∙ **[Online](https://www.last.fm/music/Evil+Neuro/_/Online)** - Evil Neuro<br/>
+> ∙ **[Online](https://www.last.fm/music/Evil+Neuro/_/Online)** - Evil Neuro<br/>
+> ∙ **[Dark Patterns](https://www.last.fm/music/Evil+Neuro/_/Dark+Patterns)** - Evil Neuro<br/>
+> ∙ **[Neurotoxin](https://www.last.fm/music/Evil+Neuro/_/Neurotoxin)** - Evil Neuro<br/>
+> ∙ **[Watch Your Own Monster](https://www.last.fm/music/Evil+Neuro/_/Watch+Your+Own+Monster)** - Evil Neuro<br/>
+> ∙ **[DIVINE](https://www.last.fm/music/STYXVII/_/DIVINE)** - STYXVII<br/>
+> ∙ **[I'M NOT A FURRY BUT (feat. GameboyJones)](https://www.last.fm/music/Ham+Sandwich/_/I'M+NOT+A+FURRY+BUT+%28feat.+GameboyJones%29)** - Ham Sandwich<br/>
+> ∙ **[Ksubi Jeans! (feat. lilbubblegum & Letoa)](https://www.last.fm/music/DeeKay/_/Ksubi+Jeans!+%28feat.+lilbubblegum+%26+Letoa%29)** - DeeKay<br/>
 > ∙ **[Irrationality](https://www.last.fm/music/Neuro-sama/_/Irrationality)** - Neuro-sama<br/>
-> ∙ **[Irrationality](https://www.last.fm/music/Neuro-sama/_/Irrationality)** - Neuro-sama<br/>
-> ∙ **[My Computer Just Became Self Aware](https://www.last.fm/music/Trevor+Moore/_/My+Computer+Just+Became+Self+Aware)** - Trevor Moore<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ---
