@@ -64,6 +64,7 @@
 <!--START_LISTENBRAINZ_RECENT:{"rows":10}-->
 🎧 **Recent Tracks**
 
+> ∙ **[What About Mouthwash?](https://www.last.fm/music/Trevor+Moore/_/What+About+Mouthwash%3F)** - Trevor Moore<br/>
 > ∙ **[Irrationality](https://www.last.fm/music/Neuro-sama/_/Irrationality)** - Neuro-sama<br/>
 > ∙ **[Irrationality](https://www.last.fm/music/Neuro-sama/_/Irrationality)** - Neuro-sama<br/>
 > ∙ **[My Computer Just Became Self Aware](https://www.last.fm/music/Trevor+Moore/_/My+Computer+Just+Became+Self+Aware)** - Trevor Moore<br/>
@@ -73,7 +74,6 @@
 > ∙ **[Lovin'♡Rabbit](https://www.last.fm/music/Raon/_/Lovin'%E2%99%A1Rabbit)** - Raon<br/>
 > ∙ **[Planet 9](https://www.last.fm/music/nihmune/_/Planet+9)** - nihmune<br/>
 > ∙ **[Redwoods](https://www.last.fm/music/nihmune/_/Redwoods)** - nihmune<br/>
-> ∙ **[What we Know](https://www.last.fm/music/nihmune/_/What+we+Know)** - nihmune<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ---
