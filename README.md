@@ -64,16 +64,16 @@
 <!--START_LISTENBRAINZ_RECENT:{"rows":10}-->
 🎧 **Recent Tracks**
 
+> ∙ **[I'm Not Good at This Adult Shit](https://www.last.fm/music/Trevor+Moore/_/I'm+Not+Good+at+This+Adult+Shit)** - Trevor Moore<br/>
+> ∙ **[Help Me](https://www.last.fm/music/Trevor+Moore/_/Help+Me)** - Trevor Moore<br/>
+> ∙ **[The Pope Rap (Modern Day Profit)](https://www.last.fm/music/Trevor+Moore/_/The+Pope+Rap+%28Modern+Day+Profit%29)** - Trevor Moore<br/>
+> ∙ **[High in Church](https://www.last.fm/music/Trevor+Moore/_/High+in+Church)** - Trevor Moore<br/>
+> ∙ **[Gays Got Married](https://www.last.fm/music/Trevor+Moore/_/Gays+Got+Married)** - Trevor Moore<br/>
+> ∙ **[What About Mouthwash?](https://www.last.fm/music/Trevor+Moore/_/What+About+Mouthwash%3F)** - Trevor Moore<br/>
 > ∙ **[What About Mouthwash?](https://www.last.fm/music/Trevor+Moore/_/What+About+Mouthwash%3F)** - Trevor Moore<br/>
 > ∙ **[Irrationality](https://www.last.fm/music/Neuro-sama/_/Irrationality)** - Neuro-sama<br/>
 > ∙ **[Irrationality](https://www.last.fm/music/Neuro-sama/_/Irrationality)** - Neuro-sama<br/>
 > ∙ **[My Computer Just Became Self Aware](https://www.last.fm/music/Trevor+Moore/_/My+Computer+Just+Became+Self+Aware)** - Trevor Moore<br/>
-> ∙ **[Founding Fathers (Rap)](https://www.last.fm/music/Trevor+Moore/_/Founding+Fathers+%28Rap%29)** - Trevor Moore<br/>
-> ∙ **[My Computer Just Became Self Aware](https://www.last.fm/music/Trevor+Moore/_/My+Computer+Just+Became+Self+Aware)** - Trevor Moore<br/>
-> ∙ **[Music Box](https://www.last.fm/music/Eminem/_/Music+Box)** - Eminem<br/>
-> ∙ **[Lovin'♡Rabbit](https://www.last.fm/music/Raon/_/Lovin'%E2%99%A1Rabbit)** - Raon<br/>
-> ∙ **[Planet 9](https://www.last.fm/music/nihmune/_/Planet+9)** - nihmune<br/>
-> ∙ **[Redwoods](https://www.last.fm/music/nihmune/_/Redwoods)** - nihmune<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ---
