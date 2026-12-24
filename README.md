@@ -64,16 +64,16 @@
 <!--START_LISTENBRAINZ_RECENT:{"rows":10}-->
 🎧 **Recent Tracks**
 
+> ∙ **[NIGHTBREAK](https://www.last.fm/music/Mori+Calliope/_/NIGHTBREAK)** - Mori Calliope<br/>
+> ∙ **[Afar](https://www.last.fm/music/Ellie+Minibot/_/Afar)** - Ellie Minibot<br/>
+> ∙ **[Crowd Pleaser](https://www.last.fm/music/nihmune/_/Crowd+Pleaser)** - nihmune<br/>
+> ∙ **[NEVER (feat. Evil Neuro)](https://www.last.fm/music/Neuro-sama%2C+Evil+Neuro/_/NEVER+%28feat.+Evil+Neuro%29)** - Neuro-sama, Evil Neuro<br/>
+> ∙ **[5032](https://www.last.fm/music/Evil+Neuro/_/5032)** - Evil Neuro<br/>
 > ∙ **[Online](https://www.last.fm/music/Evil+Neuro/_/Online)** - Evil Neuro<br/>
 > ∙ **[Online](https://www.last.fm/music/Evil+Neuro/_/Online)** - Evil Neuro<br/>
 > ∙ **[Online](https://www.last.fm/music/Evil+Neuro/_/Online)** - Evil Neuro<br/>
 > ∙ **[Dark Patterns](https://www.last.fm/music/Evil+Neuro/_/Dark+Patterns)** - Evil Neuro<br/>
 > ∙ **[Neurotoxin](https://www.last.fm/music/Evil+Neuro/_/Neurotoxin)** - Evil Neuro<br/>
-> ∙ **[Watch Your Own Monster](https://www.last.fm/music/Evil+Neuro/_/Watch+Your+Own+Monster)** - Evil Neuro<br/>
-> ∙ **[DIVINE](https://www.last.fm/music/STYXVII/_/DIVINE)** - STYXVII<br/>
-> ∙ **[I'M NOT A FURRY BUT (feat. GameboyJones)](https://www.last.fm/music/Ham+Sandwich/_/I'M+NOT+A+FURRY+BUT+%28feat.+GameboyJones%29)** - Ham Sandwich<br/>
-> ∙ **[Ksubi Jeans! (feat. lilbubblegum & Letoa)](https://www.last.fm/music/DeeKay/_/Ksubi+Jeans!+%28feat.+lilbubblegum+%26+Letoa%29)** - DeeKay<br/>
-> ∙ **[Irrationality](https://www.last.fm/music/Neuro-sama/_/Irrationality)** - Neuro-sama<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ---
