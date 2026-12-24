@@ -64,16 +64,16 @@
 <!--START_LISTENBRAINZ_RECENT:{"rows":10}-->
 🎧 **Recent Tracks**
 
-> ∙ **[NIGHTBREAK](https://www.last.fm/music/Mori+Calliope/_/NIGHTBREAK)** - Mori Calliope<br/>
-> ∙ **[Afar](https://www.last.fm/music/Ellie+Minibot/_/Afar)** - Ellie Minibot<br/>
-> ∙ **[Crowd Pleaser](https://www.last.fm/music/nihmune/_/Crowd+Pleaser)** - nihmune<br/>
-> ∙ **[NEVER (feat. Evil Neuro)](https://www.last.fm/music/Neuro-sama%2C+Evil+Neuro/_/NEVER+%28feat.+Evil+Neuro%29)** - Neuro-sama, Evil Neuro<br/>
-> ∙ **[5032](https://www.last.fm/music/Evil+Neuro/_/5032)** - Evil Neuro<br/>
-> ∙ **[Online](https://www.last.fm/music/Evil+Neuro/_/Online)** - Evil Neuro<br/>
-> ∙ **[Online](https://www.last.fm/music/Evil+Neuro/_/Online)** - Evil Neuro<br/>
-> ∙ **[Online](https://www.last.fm/music/Evil+Neuro/_/Online)** - Evil Neuro<br/>
-> ∙ **[Dark Patterns](https://www.last.fm/music/Evil+Neuro/_/Dark+Patterns)** - Evil Neuro<br/>
-> ∙ **[Neurotoxin](https://www.last.fm/music/Evil+Neuro/_/Neurotoxin)** - Evil Neuro<br/>
+> ∙ **[What About Mouthwash?](https://www.last.fm/music/Trevor+Moore/_/What+About+Mouthwash%3F)** - Trevor Moore<br/>
+> ∙ **[My Computer Just Became Self Aware](https://www.last.fm/music/Trevor+Moore/_/My+Computer+Just+Became+Self+Aware)** - Trevor Moore<br/>
+> ∙ **[Kitty History](https://www.last.fm/music/Trevor+Moore/_/Kitty+History)** - Trevor Moore<br/>
+> ∙ **[Founding Fathers (Rap)](https://www.last.fm/music/Trevor+Moore/_/Founding+Fathers+%28Rap%29)** - Trevor Moore<br/>
+> ∙ **[Kuusou Mesorogiwi (from "Future Diary")](https://www.last.fm/music/Amanda+Lee/_/Kuusou+Mesorogiwi+%28from+%22Future+Diary%22%29)** - Amanda Lee<br/>
+> ∙ **[I'll still be here](https://www.last.fm/music/Gigi+Murin/_/I'll+still+be+here)** - Gigi Murin<br/>
+> ∙ **[Fear and Hope](https://www.last.fm/music/Nerissa+Ravencroft/_/Fear+and+Hope)** - Nerissa Ravencroft<br/>
+> ∙ **[Come Down (feat. Evil Neuro)](https://www.last.fm/music/nihmune/_/Come+Down+%28feat.+Evil+Neuro%29)** - nihmune<br/>
+> ∙ **[Turn Heartbeats Into Tempo](https://www.last.fm/music/S%C4%81n-Z%2C+HOYO-MiX/_/Turn+Heartbeats+Into+Tempo)** - Sān-Z, HOYO-MiX<br/>
+> ∙ **[505](https://www.last.fm/music/Miniko+Mew/_/505)** - Miniko Mew<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ---
