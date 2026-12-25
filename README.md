@@ -64,6 +64,8 @@
 <!--START_LISTENBRAINZ_RECENT:{"rows":10}-->
 🎧 **Recent Tracks**
 
+> ∙ **[Free Bird](https://www.last.fm/music/Lynyrd+Skynyrd/_/Free+Bird)** - Lynyrd Skynyrd<br/>
+> ∙ **[Life Isn't Fair](https://www.last.fm/music/Trevor+Moore/_/Life+Isn't+Fair)** - Trevor Moore<br/>
 > ∙ **[Life Isn't Fair](https://www.last.fm/music/Trevor+Moore/_/Life+Isn't+Fair)** - Trevor Moore<br/>
 > ∙ **[What About Mouthwash?](https://www.last.fm/music/Trevor+Moore/_/What+About+Mouthwash%3F)** - Trevor Moore<br/>
 > ∙ **[My Computer Just Became Self Aware](https://www.last.fm/music/Trevor+Moore/_/My+Computer+Just+Became+Self+Aware)** - Trevor Moore<br/>
@@ -72,8 +74,6 @@
 > ∙ **[Kuusou Mesorogiwi (from "Future Diary")](https://www.last.fm/music/Amanda+Lee/_/Kuusou+Mesorogiwi+%28from+%22Future+Diary%22%29)** - Amanda Lee<br/>
 > ∙ **[I'll still be here](https://www.last.fm/music/Gigi+Murin/_/I'll+still+be+here)** - Gigi Murin<br/>
 > ∙ **[Fear and Hope](https://www.last.fm/music/Nerissa+Ravencroft/_/Fear+and+Hope)** - Nerissa Ravencroft<br/>
-> ∙ **[Come Down (feat. Evil Neuro)](https://www.last.fm/music/nihmune/_/Come+Down+%28feat.+Evil+Neuro%29)** - nihmune<br/>
-> ∙ **[Turn Heartbeats Into Tempo](https://www.last.fm/music/S%C4%81n-Z%2C+HOYO-MiX/_/Turn+Heartbeats+Into+Tempo)** - Sān-Z, HOYO-MiX<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ---
