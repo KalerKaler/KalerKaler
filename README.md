@@ -64,6 +64,7 @@
 <!--START_LISTENBRAINZ_RECENT:{"rows":10}-->
 🎧 **Recent Tracks**
 
+> ∙ **[Life Isn't Fair](https://www.last.fm/music/Trevor+Moore/_/Life+Isn't+Fair)** - Trevor Moore<br/>
 > ∙ **[What About Mouthwash?](https://www.last.fm/music/Trevor+Moore/_/What+About+Mouthwash%3F)** - Trevor Moore<br/>
 > ∙ **[My Computer Just Became Self Aware](https://www.last.fm/music/Trevor+Moore/_/My+Computer+Just+Became+Self+Aware)** - Trevor Moore<br/>
 > ∙ **[Kitty History](https://www.last.fm/music/Trevor+Moore/_/Kitty+History)** - Trevor Moore<br/>
@@ -73,7 +74,6 @@
 > ∙ **[Fear and Hope](https://www.last.fm/music/Nerissa+Ravencroft/_/Fear+and+Hope)** - Nerissa Ravencroft<br/>
 > ∙ **[Come Down (feat. Evil Neuro)](https://www.last.fm/music/nihmune/_/Come+Down+%28feat.+Evil+Neuro%29)** - nihmune<br/>
 > ∙ **[Turn Heartbeats Into Tempo](https://www.last.fm/music/S%C4%81n-Z%2C+HOYO-MiX/_/Turn+Heartbeats+Into+Tempo)** - Sān-Z, HOYO-MiX<br/>
-> ∙ **[505](https://www.last.fm/music/Miniko+Mew/_/505)** - Miniko Mew<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ---
