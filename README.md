@@ -64,16 +64,16 @@
 <!--START_LISTENBRAINZ_RECENT:{"rows":10}-->
 🎧 **Recent Tracks**
 
-> ∙ **[Free Bird](https://www.last.fm/music/Lynyrd+Skynyrd/_/Free+Bird)** - Lynyrd Skynyrd<br/>
-> ∙ **[Life Isn't Fair](https://www.last.fm/music/Trevor+Moore/_/Life+Isn't+Fair)** - Trevor Moore<br/>
-> ∙ **[Life Isn't Fair](https://www.last.fm/music/Trevor+Moore/_/Life+Isn't+Fair)** - Trevor Moore<br/>
-> ∙ **[What About Mouthwash?](https://www.last.fm/music/Trevor+Moore/_/What+About+Mouthwash%3F)** - Trevor Moore<br/>
-> ∙ **[My Computer Just Became Self Aware](https://www.last.fm/music/Trevor+Moore/_/My+Computer+Just+Became+Self+Aware)** - Trevor Moore<br/>
-> ∙ **[Kitty History](https://www.last.fm/music/Trevor+Moore/_/Kitty+History)** - Trevor Moore<br/>
-> ∙ **[Founding Fathers (Rap)](https://www.last.fm/music/Trevor+Moore/_/Founding+Fathers+%28Rap%29)** - Trevor Moore<br/>
-> ∙ **[Kuusou Mesorogiwi (from "Future Diary")](https://www.last.fm/music/Amanda+Lee/_/Kuusou+Mesorogiwi+%28from+%22Future+Diary%22%29)** - Amanda Lee<br/>
-> ∙ **[I'll still be here](https://www.last.fm/music/Gigi+Murin/_/I'll+still+be+here)** - Gigi Murin<br/>
-> ∙ **[Fear and Hope](https://www.last.fm/music/Nerissa+Ravencroft/_/Fear+and+Hope)** - Nerissa Ravencroft<br/>
+> ∙ **[Midnight Sun](https://www.last.fm/music/Zara+Larsson/_/Midnight+Sun)** - Zara Larsson<br/>
+> ∙ **[Radio Silence (feat. ASTRSK*)](https://www.last.fm/music/PlushiePup/_/Radio+Silence+%28feat.+ASTRSK*%29)** - PlushiePup<br/>
+> ∙ **[MOTTO](https://www.last.fm/music/NF/_/MOTTO)** - NF<br/>
+> ∙ **[Godzilla (feat. Juice WRLD)](https://www.last.fm/music/Eminem/_/Godzilla+%28feat.+Juice+WRLD%29)** - Eminem<br/>
+> ∙ **[slay](https://www.last.fm/music/Robopup/_/slay)** - Robopup<br/>
+> ∙ **[Feed the Machine](https://www.last.fm/music/Poor+Man's+Poison/_/Feed+the+Machine)** - Poor Man's Poison<br/>
+> ∙ **[Raging on a Sunday](https://www.last.fm/music/Bohnes/_/Raging+on+a+Sunday)** - Bohnes<br/>
+> ∙ **[guillotine](https://www.last.fm/music/Hairu+Tokyo/_/guillotine)** - Hairu Tokyo<br/>
+> ∙ **[Tokyo Stick Up](https://www.last.fm/music/Khantrast/_/Tokyo+Stick+Up)** - Khantrast<br/>
+> ∙ **[fury](https://www.last.fm/music/STIM+%26+RJ+Pasin/_/fury)** - STIM & RJ Pasin<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ---
