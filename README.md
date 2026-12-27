@@ -64,16 +64,16 @@
 <!--START_LISTENBRAINZ_RECENT:{"rows":10}-->
 🎧 **Recent Tracks**
 
-> 🎶 **[Girlfriend (Cover)](https://www.last.fm/music/Dokibird/_/Girlfriend+%28Cover%29)** - Dokibird<br/>
-> ∙ **[world.execute(me)](https://www.last.fm/music/cweamcat/_/world.execute%28me%29)** - cweamcat<br/>
-> ∙ **[Positive Mental Attitude](https://www.last.fm/music/Dysmn/_/Positive+Mental+Attitude)** - Dysmn<br/>
-> ∙ **[Prisoner (FUWAMOCO ver.)](https://www.last.fm/music/FUWAMOCO/_/Prisoner+%28FUWAMOCO+ver.%29)** - FUWAMOCO<br/>
-> ∙ **[Bottom 2 (feat. Shylily, Bao the Whale, Neuro-Sama & Camila)](https://www.last.fm/music/nihmune/_/Bottom+2+%28feat.+Shylily%2C+Bao+the+Whale%2C+Neuro-Sama+%26+Camila%29)** - nihmune<br/>
-> ∙ **[ROLLING GIRL (ローリンガール) (feat. Evil Neuro)](https://www.last.fm/music/OBKATIEKAT/_/ROLLING+GIRL+%28%E3%83%AD%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%AC%E3%83%BC%E3%83%AB%29+%28feat.+Evil+Neuro%29)** - OBKATIEKAT<br/>
-> ∙ **[Get a New Daddy](https://www.last.fm/music/The+Whitest+Kids+U'+Know/_/Get+a+New+Daddy)** - The Whitest Kids U' Know<br/>
-> ∙ **[Rule #43 - Chosen](https://www.last.fm/music/Fish+in+a+Birdcage/_/Rule+%2343+-+Chosen)** - Fish in a Birdcage<br/>
-> ∙ **[Providence](https://www.last.fm/music/Poor+Man's+Poison/_/Providence)** - Poor Man's Poison<br/>
-> ∙ **[What About Mouthwash?](https://www.last.fm/music/Trevor+Moore/_/What+About+Mouthwash%3F)** - Trevor Moore<br/>
+> ∙ **[You Make Me Sick](https://www.last.fm/music/bitbreaker/_/You+Make+Me+Sick)** - bitbreaker<br/>
+> ∙ **[Don't Look Down](https://www.last.fm/music/Ellie+Minibot/_/Don't+Look+Down)** - Ellie Minibot<br/>
+> ∙ **[Restricted Future (feat. AmaLee)](https://www.last.fm/music/nihmune/_/Restricted+Future+%28feat.+AmaLee%29)** - nihmune<br/>
+> ∙ **[Sorbet (feat. Kasane Teto)](https://www.last.fm/music/DryftiN/_/Sorbet+%28feat.+Kasane+Teto%29)** - DryftiN<br/>
+> ∙ **[the precipice](https://www.last.fm/music/Derivakat%2C+Cartian/_/the+precipice)** - Derivakat, Cartian<br/>
+> ∙ **[Hatef--k](https://www.last.fm/music/CottontailVA/_/Hatef--k)** - CottontailVA<br/>
+> ∙ **[You Hide (feat. Tyler Clark)](https://www.last.fm/music/Halacg/_/You+Hide+%28feat.+Tyler+Clark%29)** - Halacg<br/>
+> ∙ **[You Hide (feat. Tyler Clark)](https://www.last.fm/music/HalaCG/_/You+Hide+%28feat.+Tyler+Clark%29)** - HalaCG<br/>
+> ∙ **[You Hide (feat. Tyler Clark)](https://www.last.fm/music/HalaCG/_/You+Hide+%28feat.+Tyler+Clark%29)** - HalaCG<br/>
+> ∙ **[hobbies](https://www.last.fm/music/Aleyna+Moon/_/hobbies)** - Aleyna Moon<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ---
