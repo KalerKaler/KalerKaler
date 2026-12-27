@@ -64,16 +64,16 @@
 <!--START_LISTENBRAINZ_RECENT:{"rows":10}-->
 🎧 **Recent Tracks**
 
-> ∙ **[THE GIVER](https://www.last.fm/music/Grim+Salvo+%26+Witchouse+40k/_/THE+GIVER)** - Grim Salvo & Witchouse 40k<br/>
-> ∙ **[Bury Me Low](https://www.last.fm/music/8+Graves/_/Bury+Me+Low)** - 8 Graves<br/>
-> ∙ **[Midnight Sun](https://www.last.fm/music/Zara+Larsson/_/Midnight+Sun)** - Zara Larsson<br/>
-> ∙ **[Radio Silence (feat. ASTRSK*)](https://www.last.fm/music/PlushiePup/_/Radio+Silence+%28feat.+ASTRSK*%29)** - PlushiePup<br/>
-> ∙ **[MOTTO](https://www.last.fm/music/NF/_/MOTTO)** - NF<br/>
-> ∙ **[Godzilla (feat. Juice WRLD)](https://www.last.fm/music/Eminem/_/Godzilla+%28feat.+Juice+WRLD%29)** - Eminem<br/>
-> ∙ **[slay](https://www.last.fm/music/Robopup/_/slay)** - Robopup<br/>
-> ∙ **[Feed the Machine](https://www.last.fm/music/Poor+Man's+Poison/_/Feed+the+Machine)** - Poor Man's Poison<br/>
-> ∙ **[Raging on a Sunday](https://www.last.fm/music/Bohnes/_/Raging+on+a+Sunday)** - Bohnes<br/>
-> ∙ **[guillotine](https://www.last.fm/music/Hairu+Tokyo/_/guillotine)** - Hairu Tokyo<br/>
+> 🎶 **[Girlfriend (Cover)](https://www.last.fm/music/Dokibird/_/Girlfriend+%28Cover%29)** - Dokibird<br/>
+> ∙ **[world.execute(me)](https://www.last.fm/music/cweamcat/_/world.execute%28me%29)** - cweamcat<br/>
+> ∙ **[Positive Mental Attitude](https://www.last.fm/music/Dysmn/_/Positive+Mental+Attitude)** - Dysmn<br/>
+> ∙ **[Prisoner (FUWAMOCO ver.)](https://www.last.fm/music/FUWAMOCO/_/Prisoner+%28FUWAMOCO+ver.%29)** - FUWAMOCO<br/>
+> ∙ **[Bottom 2 (feat. Shylily, Bao the Whale, Neuro-Sama & Camila)](https://www.last.fm/music/nihmune/_/Bottom+2+%28feat.+Shylily%2C+Bao+the+Whale%2C+Neuro-Sama+%26+Camila%29)** - nihmune<br/>
+> ∙ **[ROLLING GIRL (ローリンガール) (feat. Evil Neuro)](https://www.last.fm/music/OBKATIEKAT/_/ROLLING+GIRL+%28%E3%83%AD%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%AC%E3%83%BC%E3%83%AB%29+%28feat.+Evil+Neuro%29)** - OBKATIEKAT<br/>
+> ∙ **[Get a New Daddy](https://www.last.fm/music/The+Whitest+Kids+U'+Know/_/Get+a+New+Daddy)** - The Whitest Kids U' Know<br/>
+> ∙ **[Rule #43 - Chosen](https://www.last.fm/music/Fish+in+a+Birdcage/_/Rule+%2343+-+Chosen)** - Fish in a Birdcage<br/>
+> ∙ **[Providence](https://www.last.fm/music/Poor+Man's+Poison/_/Providence)** - Poor Man's Poison<br/>
+> ∙ **[What About Mouthwash?](https://www.last.fm/music/Trevor+Moore/_/What+About+Mouthwash%3F)** - Trevor Moore<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ---
