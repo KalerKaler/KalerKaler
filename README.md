@@ -64,6 +64,8 @@
 <!--START_LISTENBRAINZ_RECENT:{"rows":10}-->
 🎧 **Recent Tracks**
 
+> ∙ **[THE GIVER](https://www.last.fm/music/Grim+Salvo+%26+Witchouse+40k/_/THE+GIVER)** - Grim Salvo & Witchouse 40k<br/>
+> ∙ **[Bury Me Low](https://www.last.fm/music/8+Graves/_/Bury+Me+Low)** - 8 Graves<br/>
 > ∙ **[Midnight Sun](https://www.last.fm/music/Zara+Larsson/_/Midnight+Sun)** - Zara Larsson<br/>
 > ∙ **[Radio Silence (feat. ASTRSK*)](https://www.last.fm/music/PlushiePup/_/Radio+Silence+%28feat.+ASTRSK*%29)** - PlushiePup<br/>
 > ∙ **[MOTTO](https://www.last.fm/music/NF/_/MOTTO)** - NF<br/>
@@ -72,8 +74,6 @@
 > ∙ **[Feed the Machine](https://www.last.fm/music/Poor+Man's+Poison/_/Feed+the+Machine)** - Poor Man's Poison<br/>
 > ∙ **[Raging on a Sunday](https://www.last.fm/music/Bohnes/_/Raging+on+a+Sunday)** - Bohnes<br/>
 > ∙ **[guillotine](https://www.last.fm/music/Hairu+Tokyo/_/guillotine)** - Hairu Tokyo<br/>
-> ∙ **[Tokyo Stick Up](https://www.last.fm/music/Khantrast/_/Tokyo+Stick+Up)** - Khantrast<br/>
-> ∙ **[fury](https://www.last.fm/music/STIM+%26+RJ+Pasin/_/fury)** - STIM & RJ Pasin<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ---
