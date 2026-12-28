@@ -64,16 +64,16 @@
 <!--START_LISTENBRAINZ_RECENT:{"rows":10}-->
 🎧 **Recent Tracks**
 
+> ∙ **[Hell of a Good Time (feat. Michi Mochievee)](https://www.last.fm/music/nihmune/_/Hell+of+a+Good+Time+%28feat.+Michi+Mochievee%29)** - nihmune<br/>
+> ∙ **[Drift Barbie](https://www.last.fm/music/blueberry%2C+PiNKII/_/Drift+Barbie)** - blueberry, PiNKII<br/>
+> ∙ **[Just Kill Me Already](https://www.last.fm/music/Dysmn/_/Just+Kill+Me+Already)** - Dysmn<br/>
+> ∙ **[Overclocked (feat. Kasane Teto)](https://www.last.fm/music/DryftiN/_/Overclocked+%28feat.+Kasane+Teto%29)** - DryftiN<br/>
+> ∙ **[Better](https://www.last.fm/music/LOLA+Loading/_/Better)** - LOLA Loading<br/>
+> ∙ **[Kill V. Maim](https://www.last.fm/music/Michi+Mochievee/_/Kill+V.+Maim)** - Michi Mochievee<br/>
+> ∙ **[B!TCH (feat. Vei & Lord Aethelstan)](https://www.last.fm/music/Nyanners/_/B!TCH+%28feat.+Vei+%26+Lord+Aethelstan%29)** - Nyanners<br/>
+> ∙ **[Brain Rot](https://www.last.fm/music/Tokyo+Manaka/_/Brain+Rot)** - Tokyo Manaka<br/>
+> ∙ **[MINIMUM RAGE (feat. Kasane Teto)](https://www.last.fm/music/MonochroMenace/_/MINIMUM+RAGE+%28feat.+Kasane+Teto%29)** - MonochroMenace<br/>
 > ∙ **[Cadmium Colors](https://www.last.fm/music/Jamie+Paige/_/Cadmium+Colors)** - Jamie Paige<br/>
-> ∙ **[ROT FOR CLOUT](https://www.last.fm/music/Jamie+Paige%2C+Visualeyes/_/ROT+FOR+CLOUT)** - Jamie Paige, Visualeyes<br/>
-> ∙ **[BIRDBRAIN (feat. OK Glass)](https://www.last.fm/music/Jamie+Paige/_/BIRDBRAIN+%28feat.+OK+Glass%29)** - Jamie Paige<br/>
-> ∙ **[Machine Love](https://www.last.fm/music/Jamie+Paige/_/Machine+Love)** - Jamie Paige<br/>
-> ∙ **[イガク](https://www.last.fm/music/Sasuke+Haraguchi/_/%E3%82%A4%E3%82%AC%E3%82%AF)** - Sasuke Haraguchi<br/>
-> ∙ **[God Only Knows](https://www.last.fm/music/bitbreaker/_/God+Only+Knows)** - bitbreaker<br/>
-> ∙ **[If U Seek Amy](https://www.last.fm/music/CottontailVA/_/If+U+Seek+Amy)** - CottontailVA<br/>
-> ∙ **[KILLSWITCH](https://www.last.fm/music/mekaloton/_/KILLSWITCH)** - mekaloton<br/>
-> ∙ **[Mercy X Revenge](https://www.last.fm/music/Dysmn/_/Mercy+X+Revenge)** - Dysmn<br/>
-> ∙ **[Cooler Than Me](https://www.last.fm/music/Isaa+Corva/_/Cooler+Than+Me)** - Isaa Corva<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ---
