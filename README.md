@@ -64,16 +64,16 @@
 <!--START_LISTENBRAINZ_RECENT:{"rows":10}-->
 🎧 **Recent Tracks**
 
-> ∙ **[You Make Me Sick](https://www.last.fm/music/bitbreaker/_/You+Make+Me+Sick)** - bitbreaker<br/>
-> ∙ **[Don't Look Down](https://www.last.fm/music/Ellie+Minibot/_/Don't+Look+Down)** - Ellie Minibot<br/>
-> ∙ **[Restricted Future (feat. AmaLee)](https://www.last.fm/music/nihmune/_/Restricted+Future+%28feat.+AmaLee%29)** - nihmune<br/>
-> ∙ **[Sorbet (feat. Kasane Teto)](https://www.last.fm/music/DryftiN/_/Sorbet+%28feat.+Kasane+Teto%29)** - DryftiN<br/>
-> ∙ **[the precipice](https://www.last.fm/music/Derivakat%2C+Cartian/_/the+precipice)** - Derivakat, Cartian<br/>
-> ∙ **[Hatef--k](https://www.last.fm/music/CottontailVA/_/Hatef--k)** - CottontailVA<br/>
-> ∙ **[You Hide (feat. Tyler Clark)](https://www.last.fm/music/Halacg/_/You+Hide+%28feat.+Tyler+Clark%29)** - Halacg<br/>
-> ∙ **[You Hide (feat. Tyler Clark)](https://www.last.fm/music/HalaCG/_/You+Hide+%28feat.+Tyler+Clark%29)** - HalaCG<br/>
-> ∙ **[You Hide (feat. Tyler Clark)](https://www.last.fm/music/HalaCG/_/You+Hide+%28feat.+Tyler+Clark%29)** - HalaCG<br/>
-> ∙ **[hobbies](https://www.last.fm/music/Aleyna+Moon/_/hobbies)** - Aleyna Moon<br/>
+> ∙ **[Cadmium Colors](https://www.last.fm/music/Jamie+Paige/_/Cadmium+Colors)** - Jamie Paige<br/>
+> ∙ **[ROT FOR CLOUT](https://www.last.fm/music/Jamie+Paige%2C+Visualeyes/_/ROT+FOR+CLOUT)** - Jamie Paige, Visualeyes<br/>
+> ∙ **[BIRDBRAIN (feat. OK Glass)](https://www.last.fm/music/Jamie+Paige/_/BIRDBRAIN+%28feat.+OK+Glass%29)** - Jamie Paige<br/>
+> ∙ **[Machine Love](https://www.last.fm/music/Jamie+Paige/_/Machine+Love)** - Jamie Paige<br/>
+> ∙ **[イガク](https://www.last.fm/music/Sasuke+Haraguchi/_/%E3%82%A4%E3%82%AC%E3%82%AF)** - Sasuke Haraguchi<br/>
+> ∙ **[God Only Knows](https://www.last.fm/music/bitbreaker/_/God+Only+Knows)** - bitbreaker<br/>
+> ∙ **[If U Seek Amy](https://www.last.fm/music/CottontailVA/_/If+U+Seek+Amy)** - CottontailVA<br/>
+> ∙ **[KILLSWITCH](https://www.last.fm/music/mekaloton/_/KILLSWITCH)** - mekaloton<br/>
+> ∙ **[Mercy X Revenge](https://www.last.fm/music/Dysmn/_/Mercy+X+Revenge)** - Dysmn<br/>
+> ∙ **[Cooler Than Me](https://www.last.fm/music/Isaa+Corva/_/Cooler+Than+Me)** - Isaa Corva<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ---
