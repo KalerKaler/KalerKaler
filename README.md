@@ -64,16 +64,16 @@
 <!--START_LISTENBRAINZ_RECENT:{"rows":10}-->
 🎧 **Recent Tracks**
 
-> 🎶 **[TRIPPIN? (feat. Camogod)](https://www.last.fm/music/Ham+Sandwich/_/TRIPPIN%3F+%28feat.+Camogod%29)** - Ham Sandwich<br/>
+> ∙ **[Uptown Funk (feat. Bruno Mars)](https://www.last.fm/music/Mark+Ronson/_/Uptown+Funk+%28feat.+Bruno+Mars%29)** - Mark Ronson<br/>
+> ∙ **[Free Bird](https://www.last.fm/music/Lynyrd+Skynyrd/_/Free+Bird)** - Lynyrd Skynyrd<br/>
+> ∙ **[DIA DELÍCIA (Slowed)](https://www.last.fm/music/Nakama%2C+%CE%A3P/_/DIA+DEL%C3%8DCIA+%28Slowed%29)** - Nakama, ΣP<br/>
+> ∙ **[愚人曲](https://www.last.fm/music/Steven+Grove/_/%E6%84%9A%E4%BA%BA%E6%9B%B2)** - Steven Grove<br/>
+> ∙ **[TRIPPIN? (feat. Camogod)](https://www.last.fm/music/Ham+Sandwich/_/TRIPPIN%3F+%28feat.+Camogod%29)** - Ham Sandwich<br/>
 > ∙ **[Free Bird](https://www.last.fm/music/Lynyrd+Skynyrd/_/Free+Bird)** - Lynyrd Skynyrd<br/>
 > ∙ **[Free Bird](https://www.last.fm/music/Lynyrd+Skynyrd/_/Free+Bird)** - Lynyrd Skynyrd<br/>
 > ∙ **[セパレイト - Separate (feat. Hatsune Miku)](https://www.last.fm/music/Police+Piccadilly/_/%E3%82%BB%E3%83%91%E3%83%AC%E3%82%A4%E3%83%88+-+Separate+%28feat.+Hatsune+Miku%29)** - Police Piccadilly<br/>
 > ∙ **[セパレイト - Separate (feat. Hatsune Miku)](https://www.last.fm/music/Police+Piccadilly/_/%E3%82%BB%E3%83%91%E3%83%AC%E3%82%A4%E3%83%88+-+Separate+%28feat.+Hatsune+Miku%29)** - Police Piccadilly<br/>
 > ∙ **[アイニーク](https://www.last.fm/music/RIME%2C+Police+Piccadilly/_/%E3%82%A2%E3%82%A4%E3%83%8B%E3%83%BC%E3%82%AF)** - RIME, Police Piccadilly<br/>
-> ∙ **[イレヴンス - Eleventh (feat. Hatsune Miku)](https://www.last.fm/music/Police+Piccadilly/_/%E3%82%A4%E3%83%AC%E3%83%B4%E3%83%B3%E3%82%B9+-+Eleventh+%28feat.+Hatsune+Miku%29)** - Police Piccadilly<br/>
-> ∙ **[SEX WITH MYSELF](https://www.last.fm/music/JORDY/_/SEX+WITH+MYSELF)** - JORDY<br/>
-> ∙ **[Guilty Conscience 2](https://www.last.fm/music/Eminem/_/Guilty+Conscience+2)** - Eminem<br/>
-> ∙ **[ナーヴ・インパルス - Nerve Impulse (feat. Yamine Renri)](https://www.last.fm/music/Police+Piccadilly/_/%E3%83%8A%E3%83%BC%E3%83%B4%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%91%E3%83%AB%E3%82%B9+-+Nerve+Impulse+%28feat.+Yamine+Renri%29)** - Police Piccadilly<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ---
