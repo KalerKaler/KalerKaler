@@ -64,6 +64,8 @@
 <!--START_LISTENBRAINZ_RECENT:{"rows":10}-->
 🎧 **Recent Tracks**
 
+> ∙ **[審美眼 - Aesthetic Sense](https://www.last.fm/music/Wanuka/_/%E5%AF%A9%E7%BE%8E%E7%9C%BC+-+Aesthetic+Sense)** - Wanuka<br/>
+> ∙ **[絶頂讃歌 - Orgasm Anthem](https://www.last.fm/music/Wanuka/_/%E7%B5%B6%E9%A0%82%E8%AE%83%E6%AD%8C+-+Orgasm+Anthem)** - Wanuka<br/>
 > ∙ **[Hell of a Good Time (feat. Michi Mochievee)](https://www.last.fm/music/nihmune/_/Hell+of+a+Good+Time+%28feat.+Michi+Mochievee%29)** - nihmune<br/>
 > ∙ **[Drift Barbie](https://www.last.fm/music/blueberry%2C+PiNKII/_/Drift+Barbie)** - blueberry, PiNKII<br/>
 > ∙ **[Just Kill Me Already](https://www.last.fm/music/Dysmn/_/Just+Kill+Me+Already)** - Dysmn<br/>
@@ -72,8 +74,6 @@
 > ∙ **[Kill V. Maim](https://www.last.fm/music/Michi+Mochievee/_/Kill+V.+Maim)** - Michi Mochievee<br/>
 > ∙ **[B!TCH (feat. Vei & Lord Aethelstan)](https://www.last.fm/music/Nyanners/_/B!TCH+%28feat.+Vei+%26+Lord+Aethelstan%29)** - Nyanners<br/>
 > ∙ **[Brain Rot](https://www.last.fm/music/Tokyo+Manaka/_/Brain+Rot)** - Tokyo Manaka<br/>
-> ∙ **[MINIMUM RAGE (feat. Kasane Teto)](https://www.last.fm/music/MonochroMenace/_/MINIMUM+RAGE+%28feat.+Kasane+Teto%29)** - MonochroMenace<br/>
-> ∙ **[Cadmium Colors](https://www.last.fm/music/Jamie+Paige/_/Cadmium+Colors)** - Jamie Paige<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ---
