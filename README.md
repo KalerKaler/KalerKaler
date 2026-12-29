@@ -64,16 +64,16 @@
 <!--START_LISTENBRAINZ_RECENT:{"rows":10}-->
 🎧 **Recent Tracks**
 
-> ∙ **[審美眼 - Aesthetic Sense](https://www.last.fm/music/Wanuka/_/%E5%AF%A9%E7%BE%8E%E7%9C%BC+-+Aesthetic+Sense)** - Wanuka<br/>
-> ∙ **[絶頂讃歌 - Orgasm Anthem](https://www.last.fm/music/Wanuka/_/%E7%B5%B6%E9%A0%82%E8%AE%83%E6%AD%8C+-+Orgasm+Anthem)** - Wanuka<br/>
-> ∙ **[Hell of a Good Time (feat. Michi Mochievee)](https://www.last.fm/music/nihmune/_/Hell+of+a+Good+Time+%28feat.+Michi+Mochievee%29)** - nihmune<br/>
-> ∙ **[Drift Barbie](https://www.last.fm/music/blueberry%2C+PiNKII/_/Drift+Barbie)** - blueberry, PiNKII<br/>
-> ∙ **[Just Kill Me Already](https://www.last.fm/music/Dysmn/_/Just+Kill+Me+Already)** - Dysmn<br/>
-> ∙ **[Overclocked (feat. Kasane Teto)](https://www.last.fm/music/DryftiN/_/Overclocked+%28feat.+Kasane+Teto%29)** - DryftiN<br/>
-> ∙ **[Better](https://www.last.fm/music/LOLA+Loading/_/Better)** - LOLA Loading<br/>
-> ∙ **[Kill V. Maim](https://www.last.fm/music/Michi+Mochievee/_/Kill+V.+Maim)** - Michi Mochievee<br/>
-> ∙ **[B!TCH (feat. Vei & Lord Aethelstan)](https://www.last.fm/music/Nyanners/_/B!TCH+%28feat.+Vei+%26+Lord+Aethelstan%29)** - Nyanners<br/>
-> ∙ **[Brain Rot](https://www.last.fm/music/Tokyo+Manaka/_/Brain+Rot)** - Tokyo Manaka<br/>
+> 🎶 **[TRIPPIN? (feat. Camogod)](https://www.last.fm/music/Ham+Sandwich/_/TRIPPIN%3F+%28feat.+Camogod%29)** - Ham Sandwich<br/>
+> ∙ **[Free Bird](https://www.last.fm/music/Lynyrd+Skynyrd/_/Free+Bird)** - Lynyrd Skynyrd<br/>
+> ∙ **[Free Bird](https://www.last.fm/music/Lynyrd+Skynyrd/_/Free+Bird)** - Lynyrd Skynyrd<br/>
+> ∙ **[セパレイト - Separate (feat. Hatsune Miku)](https://www.last.fm/music/Police+Piccadilly/_/%E3%82%BB%E3%83%91%E3%83%AC%E3%82%A4%E3%83%88+-+Separate+%28feat.+Hatsune+Miku%29)** - Police Piccadilly<br/>
+> ∙ **[セパレイト - Separate (feat. Hatsune Miku)](https://www.last.fm/music/Police+Piccadilly/_/%E3%82%BB%E3%83%91%E3%83%AC%E3%82%A4%E3%83%88+-+Separate+%28feat.+Hatsune+Miku%29)** - Police Piccadilly<br/>
+> ∙ **[アイニーク](https://www.last.fm/music/RIME%2C+Police+Piccadilly/_/%E3%82%A2%E3%82%A4%E3%83%8B%E3%83%BC%E3%82%AF)** - RIME, Police Piccadilly<br/>
+> ∙ **[イレヴンス - Eleventh (feat. Hatsune Miku)](https://www.last.fm/music/Police+Piccadilly/_/%E3%82%A4%E3%83%AC%E3%83%B4%E3%83%B3%E3%82%B9+-+Eleventh+%28feat.+Hatsune+Miku%29)** - Police Piccadilly<br/>
+> ∙ **[SEX WITH MYSELF](https://www.last.fm/music/JORDY/_/SEX+WITH+MYSELF)** - JORDY<br/>
+> ∙ **[Guilty Conscience 2](https://www.last.fm/music/Eminem/_/Guilty+Conscience+2)** - Eminem<br/>
+> ∙ **[ナーヴ・インパルス - Nerve Impulse (feat. Yamine Renri)](https://www.last.fm/music/Police+Piccadilly/_/%E3%83%8A%E3%83%BC%E3%83%B4%E3%83%BB%E3%82%A4%E3%83%B3%E3%83%91%E3%83%AB%E3%82%B9+-+Nerve+Impulse+%28feat.+Yamine+Renri%29)** - Police Piccadilly<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ---
