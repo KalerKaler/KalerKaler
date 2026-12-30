@@ -65,6 +65,8 @@
 🎧 **Recent Tracks**
 
 > ∙ **[!Bug!](https://www.last.fm/music/HOYO-MiX/_/!Bug!)** - HOYO-MiX<br/>
+> ∙ **[!Bug!](https://www.last.fm/music/HOYO-MiX/_/!Bug!)** - HOYO-MiX<br/>
+> ∙ **[Every Year](https://www.last.fm/music/HOYO-MiX/_/Every+Year)** - HOYO-MiX<br/>
 > ∙ **[Every Year](https://www.last.fm/music/HOYO-MiX/_/Every+Year)** - HOYO-MiX<br/>
 > ∙ **[Every Year](https://www.last.fm/music/HOYO-MiX/_/Every+Year)** - HOYO-MiX<br/>
 > ∙ **[Every Year](https://www.last.fm/music/HOYO-MiX/_/Every+Year)** - HOYO-MiX<br/>
@@ -72,8 +74,6 @@
 > ∙ **[ツユ - かくれんぼっち MV](https://www.last.fm/music/%E3%83%84%E3%83%A6/_/%E3%83%84%E3%83%A6+-+%E3%81%8B%E3%81%8F%E3%82%8C%E3%82%93%E3%81%BC%E3%81%A3%E3%81%A1+MV)** - ツユ<br/>
 > ∙ **[Encore  (Curtains)](https://www.last.fm/music/Eminem/_/Encore++%28Curtains%29)** - Eminem<br/>
 > ∙ **[ENCORE  (curtains)](https://www.last.fm/music/Eminem/_/ENCORE++%28curtains%29)** - Eminem<br/>
-> ∙ **[Black Magic](https://www.last.fm/music/Eminem/_/Black+Magic)** - Eminem<br/>
-> ∙ **[Black Magic](https://www.last.fm/music/Eminem/_/Black+Magic)** - Eminem<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ---
