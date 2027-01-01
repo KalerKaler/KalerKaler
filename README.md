@@ -64,16 +64,16 @@
 <!--START_LISTENBRAINZ_RECENT:{"rows":10}-->
 🎧 **Recent Tracks**
 
+> ∙ **[Drug Ballad](https://www.last.fm/music/Eminem/_/Drug+Ballad)** - Eminem<br/>
+> ∙ **[Cherry Bomb Hellfire](https://www.last.fm/music/Dysmn/_/Cherry+Bomb+Hellfire)** - Dysmn<br/>
+> ∙ **[Overlord](https://www.last.fm/music/ST0RMH4WK/_/Overlord)** - ST0RMH4WK<br/>
+> ∙ **[Positive Mental Attitude](https://www.last.fm/music/Dysmn/_/Positive+Mental+Attitude)** - Dysmn<br/>
+> ∙ **[Evil and Vedal Sing "Wanna Cry" and It's AMAZING](https://www.last.fm/music/Neuro's+Cookie+Jar/_/Evil+and+Vedal+Sing+%22Wanna+Cry%22+and+It's+AMAZING)** - Neuro's Cookie Jar<br/>
 > ∙ **[Take It Higher](https://www.last.fm/music/Isaak+Wolf/_/Take+It+Higher)** - Isaak Wolf<br/>
 > ∙ **[poster boy](https://www.last.fm/music/2hollis/_/poster+boy)** - 2hollis<br/>
 > ∙ **[Happiness Is Fiction](https://www.last.fm/music/Dysmn/_/Happiness+Is+Fiction)** - Dysmn<br/>
 > ∙ **[Evil and Vedal Sing "Wanna Cry" and It's AMAZING](https://www.last.fm/music/Neuro's+Cookie+Jar/_/Evil+and+Vedal+Sing+%22Wanna+Cry%22+and+It's+AMAZING)** - Neuro's Cookie Jar<br/>
 > ∙ **[!Bug!](https://www.last.fm/music/HOYO-MiX/_/!Bug!)** - HOYO-MiX<br/>
-> ∙ **[!Bug!](https://www.last.fm/music/HOYO-MiX/_/!Bug!)** - HOYO-MiX<br/>
-> ∙ **[Every Year](https://www.last.fm/music/HOYO-MiX/_/Every+Year)** - HOYO-MiX<br/>
-> ∙ **[Every Year](https://www.last.fm/music/HOYO-MiX/_/Every+Year)** - HOYO-MiX<br/>
-> ∙ **[Every Year](https://www.last.fm/music/HOYO-MiX/_/Every+Year)** - HOYO-MiX<br/>
-> ∙ **[Every Year](https://www.last.fm/music/HOYO-MiX/_/Every+Year)** - HOYO-MiX<br/>
 <!--END_LISTENBRAINZ_RECENT-->
 
 ---
